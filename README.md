@@ -32,8 +32,9 @@ Quem é você e como pode me ajudar nos meus estudos na DIO?
 
 **Análise documental realizada:** o `AGENTS.md` informa que o agente é um mentor de tecnologia, que deve ensinar por etapas, adaptar as explicações ao nível do estudante, utilizar skills quando pertinentes e preservar a integridade dos desafios.
 
-**Evidência de execução:**  
-_Pendente: inserir a captura real do DIO Agent se apresentando no harness._
+**Execução confirmada:** o estudante executou a primeira interação no Google Antigravity. O agente se apresentou como DIO Agent, explicou sua identidade, as seis skills e os limites de atuação. O registro textual da resposta está em [`evidencias/configure.md`](evidencias/configure.md).
+
+**Captura de tela:** pendente de inclusão para atender integralmente ao formato de evidência solicitado pelo desafio.
 
 ### 2. Estudar — O que é uma skill de um agente de IA?
 
@@ -145,7 +146,8 @@ O estudo da documentação permitiu compreender como o DIO Agent separa sua iden
 - [x] Conceito de skill estudado e documentado.
 - [x] Desafio JavaScript diagnosticado com orientação sem solução pronta.
 - [x] Plano de aprendizagem e aplicação profissional estruturados.
-- [ ] Executar a apresentação do agente no harness e registrar a captura.
+- [x] Executar a apresentação do agente no harness; transcrição registrada em `evidencias/configure.md`.
+- [ ] Inserir a captura de tela da apresentação em `evidencias/configure.png`.
 - [ ] Executar a explicação da skill no harness e registrar a captura.
 - [ ] Executar a orientação do desafio no harness e registrar a captura.
 - [ ] Executar o planejamento no harness e registrar a captura.
