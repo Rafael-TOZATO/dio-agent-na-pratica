@@ -124,8 +124,9 @@ Disponibilidade proposta: uma hora por dia, de segunda a sexta-feira. O cronogra
 
 **Marcos:** ao final de cada semana, revisar o artefato produzido e registrar dúvidas e pendências. A ferramenta Meta de Estudo da DIO pode apoiar o acompanhamento da constância.
 
-**Evidência de execução:**  
-_Pendente: inserir a captura real do plano produzido pelo DIO Agent._
+**Execução confirmada:** o estudante executou a solicitação de planejamento no Google Antigravity e compartilhou a resposta do DIO Agent. O plano foi ancorado nas formações públicas identificadas, separou carga horária pessoal de carga certificada, registrou pontos a validar na plataforma e estruturou quatro semanas com atividades, entregáveis e critérios de acompanhamento. A transcrição está em [`evidencias/planejar.md`](evidencias/planejar.md).
+
+**Captura de tela:** pendente de inclusão para atender integralmente ao formato de evidência solicitado pelo desafio.
 
 ### Bônus — Próximo passo na Carreira AI Builder
 
@@ -154,7 +155,8 @@ O estudo da documentação permitiu compreender como o DIO Agent separa sua iden
 - [ ] Inserir a captura de tela da explicação em `evidencias/estudar.png`.
 - [x] Executar a orientação do desafio no harness; transcrição registrada em `evidencias/praticar.md`.
 - [ ] Inserir a captura de tela da orientação em `evidencias/praticar.png`.
-- [ ] Executar o planejamento no harness e registrar a captura.
+- [x] Executar o planejamento no harness; transcrição registrada em `evidencias/planejar.md`.
+- [ ] Inserir a captura de tela do planejamento em `evidencias/planejar.png`.
 - [ ] Inserir as quatro capturas em `evidencias/`.
 - [ ] Submeter o link do repositório na plataforma DIO.
 
