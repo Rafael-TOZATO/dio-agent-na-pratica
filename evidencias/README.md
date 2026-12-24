@@ -1,14 +1,12 @@
-# Evidências do desafio
+# Evidências do desafio DIO Agent na Prática
 
-Adicione nesta pasta as quatro capturas reais obtidas durante a utilização do DIO Agent no harness.
+Esta pasta reúne as capturas reais e as transcrições das quatro interações realizadas no Google Antigravity.
 
-Arquivos esperados:
+| Arquivo | Conteúdo |
+|---|---|
+| `configure.jpg` / `configure.md` | Apresentação e configuração do DIO Agent |
+| `estudar.jpg` / `estudar.md` | Estudo sobre skills e arquitetura de agentes |
+| `praticar.jpg` / `praticar.md` | Orientação do exercício de lógica em JavaScript |
+| `planejar.jpg` / `planejar.md` | Plano de evolução na carreira AI Builder |
 
-- `configure.png` — apresentação do agente após carregar o `AGENTS.md`.
-- `estudar.png` — explicação sobre o conceito de skill.
-- `praticar.png` — orientação gradual para o exercício de soma de 1 até N.
-- `planejar.png` — plano de estudos para a Carreira AI Builder.
-
-Não utilize capturas simuladas nem exponha dados pessoais, tokens, chaves ou informações privadas.
-
-Depois de adicionar as imagens, atualize os espaços correspondentes no README principal.
+As capturas são registros das interações executadas. As transcrições complementam as imagens e facilitam a leitura do conteúdo.
