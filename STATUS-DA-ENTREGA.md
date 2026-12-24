@@ -20,7 +20,7 @@ A integração GitHub não controla a sessão do Google Antigravity. Portanto, n
 1. Apresentação: interação executada no Google Antigravity; transcrição textual registrada em `evidencias/configure.md`. Falta anexar a captura de tela exigida pelo desafio.
 2. Estudo: interação executada no Google Antigravity; resposta recebida e transcrita em `evidencias/estudar.md`. Falta anexar a captura de tela exigida pelo desafio.
 3. Prática: interação executada no Google Antigravity; orientação gradual recebida e transcrita em `evidencias/praticar.md`. Falta anexar a captura de tela exigida pelo desafio.
-4. Planejamento: solicitar o plano para a Carreira AI Builder.
+4. Planejamento: interação executada no Google Antigravity; plano de quatro semanas recebido e transcrito em `evidencias/planejar.md`. A resposta diferencia carga horária pessoal de carga certificada, identifica itens a validar na plataforma e define entregáveis e critérios de acompanhamento. Falta anexar a captura de tela exigida pelo desafio.
 
 Salvar as capturas sem dados pessoais em:
 
