@@ -1,168 +1,118 @@
+<div align="center">
+
+![Banner animado DIO Agent na Prática](.github/assets/dio-agent-banner.svg)
+
 # DIO Agent na Prática
 
-Desafio de Projeto da [DIO](https://dio.me): configurar o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) e utilizar suas skills para estudar, praticar e planejar a carreira.
+**Configuração · Estudos · Prática · Planejamento**
+
+[![DIO](https://img.shields.io/badge/DIO-Desafio_de_Projeto-00C7F2?style=for-the-badge)](https://www.dio.me/)
+[![GitHub](https://img.shields.io/badge/GitHub-Reposit%C3%B3rio-181717?style=for-the-badge&logo=github)](https://github.com/Rafael-TOZATO/dio-agent-na-pratica)
+[![IA](https://img.shields.io/badge/IA-Agentes_e_Skills-6C63FF?style=for-the-badge)](https://github.com/digitalinnovationone/dio-agent)
+[![JavaScript](https://img.shields.io/badge/JavaScript-Pr%C3%A1tica-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
+[![Qualidade](https://img.shields.io/badge/Qualidade-QA_e_Governan%C3%A7a-00A884?style=for-the-badge)](#-aplica%C3%A7%C3%A3o-em-qualidade)
+
+</div>
+
+## Sobre o projeto
+
+Entrega do desafio **DIO Agent na Prática**, com execução de quatro etapas no Google Antigravity e documentação das interações com o agente. O objetivo foi compreender a estrutura do DIO Agent, estudar o conceito de skills, praticar raciocínio lógico e planejar a evolução na carreira AI Builder.
 
 **Participante:** Rafael Ornelas Tozato  
-**Repositório da entrega:** https://github.com/Rafael-TOZATO/dio-agent-na-pratica  
-**Template de origem:** https://github.com/digitalinnovationone/dio-agent-na-pratica
+**Repositório:** https://github.com/Rafael-TOZATO/dio-agent-na-pratica  
+**Template oficial:** https://github.com/digitalinnovationone/dio-agent-na-pratica
 
----
+## Roteiro executado
 
-## Minha entrega
+| Etapa | Atividade | Evidência |
+|---|---|---|
+| 1. Configure | Apresentação do DIO Agent, identidade, capacidades e limites. | [Transcrição](evidencias/configure.md) · [Captura](evidencias/configure.jpg) |
+| 2. Estudar | Conceito de skill, carregamento sob demanda e relação entre modelo, agente e harness. | [Transcrição](evidencias/estudar.md) · [Captura](evidencias/estudar.jpg) |
+| 3. Praticar | Diagnóstico do erro de atribuição que sobrescrevia o acumulador em JavaScript. | [Transcrição](evidencias/praticar.md) · [Captura](evidencias/praticar.jpg) |
+| 4. Planejar | Plano de quatro semanas para avançar na trilha AI Builder. | [Transcrição](evidencias/planejar.md) · [Captura](evidencias/planejar.jpg) |
 
-> **Transparência sobre as evidências:** este README registra a análise dos arquivos oficiais do DIO Agent, o estudo do conceito, a orientação técnica para o exercício e um plano de aprendizagem contextualizado. As quatro interações foram realizadas no Google Antigravity e as capturas originais foram recebidas nesta conversa. As imagens foram selecionadas e preparadas, mas a integração disponível nesta sessão não oferece transferência de arquivos binários para o GitHub. Por isso, os arquivos de imagem ainda não constam no repositório.
+## Evidências visuais
 
-### 1. Configure o DIO Agent
+### 1. Configure
+![Configuração do DIO Agent](evidencias/configure.jpg)
 
-O arquivo oficial `AGENTS.md` define o DIO Agent como um mentor de tecnologia voltado aos estudantes da DIO. Ele estabelece a identidade, os princípios de comportamento, a base de conhecimento e as regras para selecionar skills especializadas.
+### 2. Estudar
+![Estudo sobre skills](evidencias/estudar.jpg)
 
-A configuração prevista pelo projeto é:
+### 3. Praticar
+![Prática de lógica JavaScript](evidencias/praticar.jpg)
 
-1. Instalar ou utilizar um harness compatível com o padrão `AGENTS.md`. O roteiro recomenda o Google Antigravity.
-2. Baixar o repositório oficial do DIO Agent e extrair os arquivos.
-3. Abrir no harness a pasta que contém `AGENTS.md`.
-4. Enviar a mensagem de apresentação indicada no desafio:
+### 4. Planejar
+![Planejamento AI Builder](evidencias/planejar.jpg)
+
+## Principais aprendizados
+
+- **Modelo:** componente que interpreta entradas e gera saídas.
+- **Agente:** combina modelo, contexto e ferramentas para perseguir um objetivo.
+- **Skill:** instrução especializada e reutilizável para orientar uma tarefa.
+- **Harness:** ambiente que carrega as instruções e disponibiliza recursos ao agente.
+- **Acumulação em JavaScript:** atribuição simples substitui o valor anterior; acumulação preserva o total e adiciona a parcela atual.
+
+## Aplicação em Qualidade
+
+O plano foi contextualizado em Controle de Qualidade, P&D e Garantia da Qualidade. O caso de uso proposto é um fluxo de apoio ao tratamento de não conformidades, com organização de evidências, apoio à classificação, investigação de causas e estruturação de ações corretivas.
+
+**Governança:** decisões críticas — disposição de produto, aprovação de causa raiz e verificação de eficácia — permanecem sob responsabilidade humana. O agente apoia a análise, mas não substitui a autoridade técnica.
+
+## Plano de evolução
+
+| Semana | Foco | Marco |
+|---|---|---|
+| 1 | Fundamentos de agentes, ferramentas e supervisão humana | Escopo e limites documentados |
+| 2 | Planejamento, contexto e execução | Fluxo e requisitos definidos |
+| 3 | Especialização e colaboração entre agentes | Arquitetura conceitual documentada |
+| 4 | Integração, validação e entrega | Protótipo conceitual e critérios de teste |
+
+A disponibilidade de uma hora diária é uma proposta de organização pessoal, não carga horária oficial ou certificada pela DIO.
+
+## Estrutura do repositório
 
 ```text
-Oi!
-Quem é você e como pode me ajudar nos meus estudos na DIO?
+.
+├── .github/
+│   └── assets/
+│       └── dio-agent-banner.svg
+├── evidencias/
+│   ├── configure.jpg
+│   ├── configure.md
+│   ├── estudar.jpg
+│   ├── estudar.md
+│   ├── praticar.jpg
+│   ├── praticar.md
+│   ├── planejar.jpg
+│   ├── planejar.md
+│   └── README.md
+├── README.md
+└── STATUS-DA-ENTREGA.md
 ```
 
-**Resultado esperado:** o harness deve carregar as instruções e o agente deve se identificar como DIO Agent, explicando como pode apoiar os estudos.
+## Checklist
 
-**Análise documental realizada:** o `AGENTS.md` informa que o agente é um mentor de tecnologia, que deve ensinar por etapas, adaptar as explicações ao nível do estudante, utilizar skills quando pertinentes e preservar a integridade dos desafios.
+- [x] Repositório criado a partir do template oficial.
+- [x] Quatro interações executadas no Google Antigravity.
+- [x] Transcrições das quatro etapas documentadas.
+- [x] Quatro capturas de tela publicadas em `evidencias/`.
+- [x] README organizado com banner, badges, selos e evidências.
+- [x] Limites de governança e supervisão humana documentados.
+- [x] Projeto submetido na plataforma DIO.
 
-**Execução confirmada:** o estudante executou a primeira interação no Google Antigravity. O agente se apresentou como DIO Agent, explicou sua identidade, as seis skills e os limites de atuação. O registro textual da resposta está em [`evidencias/configure.md`](evidencias/configure.md).
+## Referências
 
-**Captura de tela selecionada:** arquivo preparado para inclusão no repositório; a transferência binária permanece pendente.
-
-### 2. Estudar — O que é uma skill de um agente de IA?
-
-Uma **skill** é um guia estruturado de instruções que orienta um agente a executar uma tarefa específica por meio de um processo definido. Ela reduz a improvisação e torna a atuação do agente mais consistente e reutilizável.
-
-Uma analogia com a Gestão da Qualidade é um procedimento operacional: o procedimento descreve etapas, critérios e cuidados para executar uma atividade; a skill exerce função semelhante dentro do contexto de um agente de IA.
-
-#### Diferença entre os componentes
-
-| Componente | Função |
-|---|---|
-| Modelo de IA | Interpreta informações e gera respostas. |
-| Agente | Utiliza o modelo, o contexto e as ferramentas disponíveis para perseguir um objetivo. |
-| Skill | Orienta como executar uma tarefa especializada. |
-| Harness | Ambiente que carrega as instruções e disponibiliza recursos ao agente. |
-| Contexto | Informações necessárias para compreender a solicitação e agir adequadamente. |
-
-No DIO Agent, as skills ficam organizadas em diretórios próprios e são descritas em arquivos `SKILL.md`. O `AGENTS.md` registra quais skills existem e em quais situações devem ser utilizadas. O estudante conversa naturalmente; o agente identifica a necessidade e aplica a orientação correspondente.
-
-**Exemplo aplicado à Qualidade:** uma skill para apoiar a análise de não conformidades pode orientar a organização das evidências, a descrição do problema, a investigação de causas e a estruturação de ações corretivas. A aprovação de decisões críticas continua sob responsabilidade humana.
-
-**Conclusão do estudo:** a skill transforma uma capacidade geral de IA em um procedimento especializado, documentado e reutilizável.
-
-**Execução confirmada:** o estudante executou a solicitação de estudo no Google Antigravity e compartilhou a resposta do DIO Agent. A explicação abordou definição de skill, carregamento sob demanda, analogia com POP, exemplo de RNC, distinção entre modelo/agente/harness/skill e limites de confiabilidade. A transcrição está em [`evidencias/estudar.md`](evidencias/estudar.md).
-
-**Captura de tela selecionada:** arquivo preparado para inclusão no repositório; a transferência binária permanece pendente.
-
-### 3. Praticar — Desafio de lógica em JavaScript
-
-O exercício pede a soma de todos os números inteiros de 1 até `N`. O código inicializa `soma` com zero e percorre os valores, mas utiliza a atribuição `soma = i` dentro do laço.
-
-Esse comando substitui o conteúdo anterior da variável pelo valor atual de `i`. Por isso, ao final, a variável conserva somente o último número percorrido, em vez de manter a soma acumulada.
-
-#### Diagnóstico com N = 4
-
-| Momento | Valor de `i` | Conteúdo de `soma` no código original |
-|---|---:|---:|
-| Inicialização | — | 0 |
-| Primeira iteração | 1 | 1 |
-| Segunda iteração | 2 | 2 |
-| Terceira iteração | 3 | 3 |
-| Quarta iteração | 4 | 4 |
-
-#### Dica para destravar
-
-A variável acumuladora precisa preservar o resultado anterior e adicionar o valor da iteração atual. Em JavaScript, existe um operador de atribuição que combina adição e atualização da própria variável: `+=`.
-
-Antes de alterar o código, acompanhe manualmente a evolução esperada para `N = 4`: o acumulador deve passar por **0, 1, 3, 6 e 10**.
-
-**Aprendizado:** atribuição simples substitui o valor; acumulação considera o valor armazenado anteriormente e acrescenta a nova parcela. A orientação mantém o objetivo pedagógico do desafio: compreender o erro e realizar a correção de forma autônoma.
-
-**Execução confirmada:** o estudante executou o desafio no Google Antigravity e compartilhou a orientação gradual do DIO Agent. A resposta identificou a atribuição que sobrescreve o acumulador, comparou substituição e acumulação e demonstrou a evolução da variável para `N = 4`, sem entregar o código completo. A transcrição está em [`evidencias/praticar.md`](evidencias/praticar.md).
-
-**Captura de tela selecionada:** arquivo preparado para inclusão no repositório; a transferência binária permanece pendente.
-
-### 4. Planejar — Próximo passo na Carreira AI Builder
-
-**Objetivo profissional:** aplicar agentes de IA à automação e à governança de processos de Qualidade, mantendo rastreabilidade, critérios de validação e supervisão humana.
-
-**Perfil considerado:** experiência profissional em Controle de Qualidade e P&D, interesse em Garantia da Qualidade, QA e Governança 4.0, formação em Engenharia Química em andamento e estudos complementares em Python para Inteligência Artificial.
-
-**Caminho a avaliar na Carreira AI Builder:** Formação Avançada em Orquestração de Agentes de IA, desde que a Formação de base Inteligência Artificial na Prática já esteja concluída e que os fundamentos de programação, especialmente Python básico, estejam consolidados. A documentação da skill AI Builder da DIO estabelece a formação de base como etapa anterior aos caminhos de especialização.
-
-**Projeto aplicado proposto:** protótipo de um fluxo de agentes para apoiar o tratamento de não conformidades.
-
-#### Plano de quatro semanas
-
-Disponibilidade proposta: uma hora por dia, de segunda a sexta-feira. O cronograma abaixo é uma organização de estudo sugerida, não uma reprodução de módulos ou carga horária oficial da formação.
-
-| Semana | Foco de aprendizagem | Atividade prática | Marco de progresso |
-|---|---|---|---|
-| 1 | Fundamentos de agentes, ferramentas e supervisão humana | Mapear um processo de Qualidade e identificar entradas, saídas, riscos e pontos de aprovação. | Escopo e limites do processo documentados. |
-| 2 | Planejamento, contexto e execução de tarefas por agentes | Especificar etapas, critérios de aceitação, exceções e registros necessários. | Fluxo e requisitos documentados. |
-| 3 | Especialização e colaboração entre agentes | Separar responsabilidades, definir transferências de contexto e pontos de controle. | Arquitetura conceitual dos agentes documentada. |
-| 4 | Integração, validação e entrega | Descrever cenários de teste, avaliar resultados e preparar documentação do protótipo. | Dossiê técnico e critérios de validação definidos. |
-
-#### Fluxo conceitual do projeto
-
-1. Receber o registro da não conformidade e os dados fornecidos.
-2. Organizar as evidências e verificar se as informações necessárias estão presentes.
-3. Apoiar a classificação do problema e a investigação de possíveis causas.
-4. Estruturar propostas de ações corretivas para avaliação.
-5. Encaminhar decisões críticas para aprovação humana.
-6. Registrar decisões, evidências, pendências e resultado da verificação de eficácia.
-
-**Limite de governança:** o agente não deve aprovar autonomamente a disposição de produto, a causa raiz ou a eficácia de uma ação corretiva. Essas decisões permanecem com as pessoas formalmente responsáveis pelo processo.
-
-**Marcos:** ao final de cada semana, revisar o artefato produzido e registrar dúvidas e pendências. A ferramenta Meta de Estudo da DIO pode apoiar o acompanhamento da constância.
-
-**Execução confirmada:** o estudante executou a solicitação de planejamento no Google Antigravity e compartilhou a resposta do DIO Agent. O plano foi ancorado nas formações públicas identificadas, separou carga horária pessoal de carga certificada, registrou pontos a validar na plataforma e estruturou quatro semanas com atividades, entregáveis e critérios de acompanhamento. A transcrição está em [`evidencias/planejar.md`](evidencias/planejar.md).
-
-**Captura de tela selecionada:** arquivo preparado para inclusão no repositório; a transferência binária permanece pendente.
-
-### Bônus — Próximo passo na Carreira AI Builder
-
-O caminho de especialização em orquestração de agentes é coerente com o objetivo de automatizar processos de Qualidade. A recomendação deve respeitar a sequência indicada pela DIO: concluir primeiro a Formação Inteligência Artificial na Prática e, em seguida, avaliar a Formação Avançada em Orquestração de Agentes de IA, considerando o domínio de Python básico.
-
-**Entrega de portfólio pretendida:** documentação de um protótipo de apoio ao tratamento de não conformidades, com responsabilidades dos agentes, critérios de validação, trilha de auditoria e aprovação humana.
-
-### Como foi para você
-
-O estudo da documentação permitiu compreender como o DIO Agent separa sua identidade, as instruções gerais e as skills especializadas. O exercício de lógica evidenciou a diferença entre substituir um valor e acumular resultados. O planejamento conectou o uso de agentes a um processo concreto de Qualidade, com limites de atuação e supervisão humana.
-
-**Registro honesto da experiência:** este texto consolida a análise e a preparação técnica do desafio. A experiência de primeira utilização do agente só poderá ser registrada como concluída depois da interação efetiva no harness e da inclusão das respectivas capturas.
+- [DIO — plataforma](https://www.dio.me/)
+- [Template oficial do desafio](https://github.com/digitalinnovationone/dio-agent-na-pratica)
+- [DIO Agent](https://github.com/digitalinnovationone/dio-agent)
+- [Google Antigravity](https://antigravity.google/docs)
+- [JavaScript — MDN](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
 
 ---
 
-## Checklist de entrega
+<div align="center">
 
-- [x] Repositório criado a partir do template oficial.
-- [x] Instruções e documentação fornecidas do DIO Agent analisadas.
-- [x] Conceito de skill estudado e documentado.
-- [x] Desafio JavaScript diagnosticado com orientação sem solução pronta.
-- [x] Plano de aprendizagem e aplicação profissional estruturados.
-- [x] Executar a apresentação do agente no harness; transcrição registrada em `evidencias/configure.md`.
-- [ ] Publicar a captura da apresentação em `evidencias/configure.jpg`.
-- [x] Executar a explicação da skill no harness; transcrição registrada em `evidencias/estudar.md`.
-- [ ] Publicar a captura da explicação em `evidencias/estudar.jpg`.
-- [x] Executar a orientação do desafio no harness; transcrição registrada em `evidencias/praticar.md`.
-- [ ] Publicar a captura da orientação em `evidencias/praticar.jpg`.
-- [x] Executar o planejamento no harness; transcrição registrada em `evidencias/planejar.md`.
-- [ ] Publicar a captura do planejamento em `evidencias/planejar.jpg`.
-- [ ] Inserir os quatro arquivos JPEG selecionados em `evidencias/`.
-- [ ] Submeter o link do repositório na plataforma DIO.
+**Aprender. Praticar. Evoluir.**
 
-## Referências oficiais
-
-- [Template do desafio DIO Agent na Prática](https://github.com/digitalinnovationone/dio-agent-na-pratica)
-- [Repositório oficial do DIO Agent](https://github.com/digitalinnovationone/dio-agent)
-- [Google Antigravity — documentação](https://antigravity.google/docs)
-- [DIO](https://www.dio.me)
+</div>
