@@ -86,8 +86,9 @@ Antes de alterar o código, acompanhe manualmente a evolução esperada para `N 
 
 **Aprendizado:** atribuição simples substitui o valor; acumulação considera o valor armazenado anteriormente e acrescenta a nova parcela. A orientação mantém o objetivo pedagógico do desafio: compreender o erro e realizar a correção de forma autônoma.
 
-**Evidência de execução:**  
-_Pendente: inserir a captura real da orientação gradual apresentada pelo DIO Agent._
+**Execução confirmada:** o estudante executou o desafio no Google Antigravity e compartilhou a orientação gradual do DIO Agent. A resposta identificou a atribuição que sobrescreve o acumulador, comparou substituição e acumulação e demonstrou a evolução da variável para `N = 4`, sem entregar o código completo. A transcrição está em [`evidencias/praticar.md`](evidencias/praticar.md).
+
+**Captura de tela:** pendente de inclusão para atender integralmente ao formato de evidência solicitado pelo desafio.
 
 ### 4. Planejar — Próximo passo na Carreira AI Builder
 
@@ -151,7 +152,8 @@ O estudo da documentação permitiu compreender como o DIO Agent separa sua iden
 - [ ] Inserir a captura de tela da apresentação em `evidencias/configure.png`.
 - [x] Executar a explicação da skill no harness; transcrição registrada em `evidencias/estudar.md`.
 - [ ] Inserir a captura de tela da explicação em `evidencias/estudar.png`.
-- [ ] Executar a orientação do desafio no harness e registrar a captura.
+- [x] Executar a orientação do desafio no harness; transcrição registrada em `evidencias/praticar.md`.
+- [ ] Inserir a captura de tela da orientação em `evidencias/praticar.png`.
 - [ ] Executar o planejamento no harness e registrar a captura.
 - [ ] Inserir as quatro capturas em `evidencias/`.
 - [ ] Submeter o link do repositório na plataforma DIO.
