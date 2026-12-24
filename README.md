@@ -58,8 +58,9 @@ No DIO Agent, as skills ficam organizadas em diretórios próprios e são descri
 
 **Conclusão do estudo:** a skill transforma uma capacidade geral de IA em um procedimento especializado, documentado e reutilizável.
 
-**Evidência de execução:**  
-_Pendente: inserir a captura real da explicação fornecida pelo DIO Agent._
+**Execução confirmada:** o estudante executou a solicitação de estudo no Google Antigravity e compartilhou a resposta do DIO Agent. A explicação abordou definição de skill, carregamento sob demanda, analogia com POP, exemplo de RNC, distinção entre modelo/agente/harness/skill e limites de confiabilidade. A transcrição está em [`evidencias/estudar.md`](evidencias/estudar.md).
+
+**Captura de tela:** pendente de inclusão para atender integralmente ao formato de evidência solicitado pelo desafio.
 
 ### 3. Praticar — Desafio de lógica em JavaScript
 
@@ -148,7 +149,8 @@ O estudo da documentação permitiu compreender como o DIO Agent separa sua iden
 - [x] Plano de aprendizagem e aplicação profissional estruturados.
 - [x] Executar a apresentação do agente no harness; transcrição registrada em `evidencias/configure.md`.
 - [ ] Inserir a captura de tela da apresentação em `evidencias/configure.png`.
-- [ ] Executar a explicação da skill no harness e registrar a captura.
+- [x] Executar a explicação da skill no harness; transcrição registrada em `evidencias/estudar.md`.
+- [ ] Inserir a captura de tela da explicação em `evidencias/estudar.png`.
 - [ ] Executar a orientação do desafio no harness e registrar a captura.
 - [ ] Executar o planejamento no harness e registrar a captura.
 - [ ] Inserir as quatro capturas em `evidencias/`.
