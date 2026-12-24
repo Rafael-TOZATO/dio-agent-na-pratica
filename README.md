@@ -10,7 +10,7 @@ Desafio de Projeto da [DIO](https://dio.me): configurar o [DIO Agent](https://gi
 
 ## Minha entrega
 
-> **Transparência sobre as evidências:** este README registra a análise dos arquivos oficiais do DIO Agent, o estudo do conceito, a orientação técnica para o exercício e um plano de aprendizagem contextualizado. A execução interativa do agente em um harness externo e as capturas de tela correspondentes ainda não foram comprovadas nesta entrega. Os espaços abaixo estão reservados para evidências reais; nenhuma captura foi simulada.
+> **Transparência sobre as evidências:** este README registra a análise dos arquivos oficiais do DIO Agent, o estudo do conceito, a orientação técnica para o exercício e um plano de aprendizagem contextualizado. As quatro interações foram realizadas no Google Antigravity e as capturas originais foram recebidas nesta conversa. As imagens foram selecionadas e preparadas, mas a integração disponível nesta sessão não oferece transferência de arquivos binários para o GitHub. Por isso, os arquivos de imagem ainda não constam no repositório.
 
 ### 1. Configure o DIO Agent
 
@@ -34,7 +34,7 @@ Quem é você e como pode me ajudar nos meus estudos na DIO?
 
 **Execução confirmada:** o estudante executou a primeira interação no Google Antigravity. O agente se apresentou como DIO Agent, explicou sua identidade, as seis skills e os limites de atuação. O registro textual da resposta está em [`evidencias/configure.md`](evidencias/configure.md).
 
-**Captura de tela:** pendente de inclusão para atender integralmente ao formato de evidência solicitado pelo desafio.
+**Captura de tela selecionada:** arquivo preparado para inclusão no repositório; a transferência binária permanece pendente.
 
 ### 2. Estudar — O que é uma skill de um agente de IA?
 
@@ -60,7 +60,7 @@ No DIO Agent, as skills ficam organizadas em diretórios próprios e são descri
 
 **Execução confirmada:** o estudante executou a solicitação de estudo no Google Antigravity e compartilhou a resposta do DIO Agent. A explicação abordou definição de skill, carregamento sob demanda, analogia com POP, exemplo de RNC, distinção entre modelo/agente/harness/skill e limites de confiabilidade. A transcrição está em [`evidencias/estudar.md`](evidencias/estudar.md).
 
-**Captura de tela:** pendente de inclusão para atender integralmente ao formato de evidência solicitado pelo desafio.
+**Captura de tela selecionada:** arquivo preparado para inclusão no repositório; a transferência binária permanece pendente.
 
 ### 3. Praticar — Desafio de lógica em JavaScript
 
@@ -88,7 +88,7 @@ Antes de alterar o código, acompanhe manualmente a evolução esperada para `N 
 
 **Execução confirmada:** o estudante executou o desafio no Google Antigravity e compartilhou a orientação gradual do DIO Agent. A resposta identificou a atribuição que sobrescreve o acumulador, comparou substituição e acumulação e demonstrou a evolução da variável para `N = 4`, sem entregar o código completo. A transcrição está em [`evidencias/praticar.md`](evidencias/praticar.md).
 
-**Captura de tela:** pendente de inclusão para atender integralmente ao formato de evidência solicitado pelo desafio.
+**Captura de tela selecionada:** arquivo preparado para inclusão no repositório; a transferência binária permanece pendente.
 
 ### 4. Planejar — Próximo passo na Carreira AI Builder
 
@@ -126,7 +126,7 @@ Disponibilidade proposta: uma hora por dia, de segunda a sexta-feira. O cronogra
 
 **Execução confirmada:** o estudante executou a solicitação de planejamento no Google Antigravity e compartilhou a resposta do DIO Agent. O plano foi ancorado nas formações públicas identificadas, separou carga horária pessoal de carga certificada, registrou pontos a validar na plataforma e estruturou quatro semanas com atividades, entregáveis e critérios de acompanhamento. A transcrição está em [`evidencias/planejar.md`](evidencias/planejar.md).
 
-**Captura de tela:** pendente de inclusão para atender integralmente ao formato de evidência solicitado pelo desafio.
+**Captura de tela selecionada:** arquivo preparado para inclusão no repositório; a transferência binária permanece pendente.
 
 ### Bônus — Próximo passo na Carreira AI Builder
 
@@ -150,14 +150,14 @@ O estudo da documentação permitiu compreender como o DIO Agent separa sua iden
 - [x] Desafio JavaScript diagnosticado com orientação sem solução pronta.
 - [x] Plano de aprendizagem e aplicação profissional estruturados.
 - [x] Executar a apresentação do agente no harness; transcrição registrada em `evidencias/configure.md`.
-- [ ] Inserir a captura de tela da apresentação em `evidencias/configure.png`.
+- [ ] Publicar a captura da apresentação em `evidencias/configure.jpg`.
 - [x] Executar a explicação da skill no harness; transcrição registrada em `evidencias/estudar.md`.
-- [ ] Inserir a captura de tela da explicação em `evidencias/estudar.png`.
+- [ ] Publicar a captura da explicação em `evidencias/estudar.jpg`.
 - [x] Executar a orientação do desafio no harness; transcrição registrada em `evidencias/praticar.md`.
-- [ ] Inserir a captura de tela da orientação em `evidencias/praticar.png`.
+- [ ] Publicar a captura da orientação em `evidencias/praticar.jpg`.
 - [x] Executar o planejamento no harness; transcrição registrada em `evidencias/planejar.md`.
-- [ ] Inserir a captura de tela do planejamento em `evidencias/planejar.png`.
-- [ ] Inserir as quatro capturas em `evidencias/`.
+- [ ] Publicar a captura do planejamento em `evidencias/planejar.jpg`.
+- [ ] Inserir os quatro arquivos JPEG selecionados em `evidencias/`.
 - [ ] Submeter o link do repositório na plataforma DIO.
 
 ## Referências oficiais
