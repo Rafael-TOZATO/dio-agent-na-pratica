@@ -19,7 +19,7 @@ A integração GitHub não controla a sessão do Google Antigravity. Portanto, n
 
 1. Apresentação: interação executada no Google Antigravity; transcrição textual registrada em `evidencias/configure.md`. Falta anexar a captura de tela exigida pelo desafio.
 2. Estudo: interação executada no Google Antigravity; resposta recebida e transcrita em `evidencias/estudar.md`. Falta anexar a captura de tela exigida pelo desafio.
-3. Prática: solicitar a orientação gradual para o exercício de soma.
+3. Prática: interação executada no Google Antigravity; orientação gradual recebida e transcrita em `evidencias/praticar.md`. Falta anexar a captura de tela exigida pelo desafio.
 4. Planejamento: solicitar o plano para a Carreira AI Builder.
 
 Salvar as capturas sem dados pessoais em:
