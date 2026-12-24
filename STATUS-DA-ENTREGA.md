@@ -1,36 +1,32 @@
 # Status da entrega — DIO Agent na Prática
 
-**Repositório:** https://github.com/Rafael-TOZATO/dio-agent-na-pratica  
-**Template de origem:** https://github.com/digitalinnovationone/dio-agent-na-pratica  
-**Agente:** https://github.com/digitalinnovationone/dio-agent
+**Repositório:** https://github.com/Rafael-TOZATO/dio-agent-na-pratica
 
-## Escopo realizado nesta atualização
+## Evidências revisadas
 
-- Confirmada a existência do repositório pessoal e a permissão de escrita.
-- Confirmado que o repositório foi criado a partir do template oficial, preservando o README original como base de roteiro.
-- Analisados os arquivos fornecidos: AGENTS.md, CLAUDE.md, README.md, persona.md, youcom-mcp.md, SKILL.md e dio-platform.md.
-- Atualizado o README com os registros técnicos das quatro etapas, a aplicação à Qualidade e o checklist de entrega.
-- Mantida a integridade pedagógica do exercício: orientação conceitual sem fornecer a solução completa para copiar.
-- Não foram modificados quaisquer outros repositórios.
+As quatro interações no Google Antigravity foram realizadas e suas transcrições já estão versionadas:
+- Configure — apresentação e identidade do DIO Agent.
+- Estudar — conceito de skill e aplicação à Gestão da Qualidade.
+- Praticar — diagnóstico do erro de acumulação em JavaScript.
+- Planejar — plano de quatro semanas e marcos de aprendizagem.
 
-## Pendências que exigem execução local no harness
+Quatro capturas correspondentes foram selecionadas entre os anexos recebidos e preparadas em JPEG:
+- `evidencias/configure.jpg`
+- `evidencias/estudar.jpg`
+- `evidencias/praticar.jpg`
+- `evidencias/planejar.jpg`
 
-A integração GitHub não controla a sessão do Google Antigravity. Portanto, não é possível comprovar por esta atualização que o DIO Agent foi carregado e respondeu aos quatro prompts. As capturas reais permanecem pendentes.
+## Limitação técnica
 
-1. Apresentação: interação executada no Google Antigravity; transcrição textual registrada em `evidencias/configure.md`. Falta anexar a captura de tela exigida pelo desafio.
-2. Estudo: interação executada no Google Antigravity; resposta recebida e transcrita em `evidencias/estudar.md`. Falta anexar a captura de tela exigida pelo desafio.
-3. Prática: interação executada no Google Antigravity; orientação gradual recebida e transcrita em `evidencias/praticar.md`. Falta anexar a captura de tela exigida pelo desafio.
-4. Planejamento: interação executada no Google Antigravity; plano de quatro semanas recebido e transcrito em `evidencias/planejar.md`. A resposta diferencia carga horária pessoal de carga certificada, identifica itens a validar na plataforma e define entregáveis e critérios de acompanhamento. Falta anexar a captura de tela exigida pelo desafio.
+A sessão dispõe de operações GitHub para arquivos de texto e objetos Git, mas não disponibiliza um canal de transferência dos bytes dos anexos para criação dos blobs binários. Portanto, as imagens ainda não foram publicadas no repositório. Não se deve marcar a inclusão como concluída até verificar os quatro arquivos no GitHub.
 
-Salvar as capturas sem dados pessoais em:
+## Estado
 
-- evidencias/configure.png
-- evidencias/estudar.png
-- evidencias/praticar.png
-- evidencias/planejar.png
+- [x] Quatro interações executadas e transcritas.
+- [x] Capturas recebidas, filtradas e preparadas.
+- [x] Documentação revisada para refletir o estado real.
+- [ ] Publicar os quatro JPEGs em `evidencias/`.
+- [ ] Incorporar as imagens ao README.
+- [ ] Submeter o link na plataforma DIO.
 
-## Critério para considerar concluído
-
-O desafio estará documentalmente completo quando as quatro interações reais forem comprovadas pelas capturas, o README for atualizado com essas imagens e o link do repositório for submetido na plataforma DIO.
-
-**Status atual: documentação preparada; execução no harness, evidências e submissão DIO pendentes.**
+**Status:** documentação e transcrições concluídas; publicação binária das capturas e submissão DIO pendentes.
