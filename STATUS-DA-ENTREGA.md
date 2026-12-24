@@ -17,7 +17,7 @@
 
 A integração GitHub não controla a sessão do Google Antigravity. Portanto, não é possível comprovar por esta atualização que o DIO Agent foi carregado e respondeu aos quatro prompts. As capturas reais permanecem pendentes.
 
-1. Apresentação: enviar o prompt de configuração do desafio.
+1. Apresentação: interação executada no Google Antigravity; transcrição textual registrada em `evidencias/configure.md`. Falta anexar a captura de tela exigida pelo desafio.
 2. Estudo: solicitar a explicação sobre skills.
 3. Prática: solicitar a orientação gradual para o exercício de soma.
 4. Planejamento: solicitar o plano para a Carreira AI Builder.
